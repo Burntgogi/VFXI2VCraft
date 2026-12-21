@@ -1,0 +1,89 @@
+<!doctype html><meta charset="utf-8" /><title>VFXI2VCraft / Effect Studio</title>
+<style>
+  body {
+    margin: 0;
+    background: #0e141c;
+    color: #ccdae6;
+    font: 14px system-ui;
+    display: grid;
+    grid-template-columns: 1fr 268px;
+    height: 100vh;
+    color-scheme: dark;
+    accent-color: #5de0cc;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    justify-content: center;
+  }
+  canvas {
+    width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+  }
+  aside {
+    padding: 20px;
+    background: #18212b;
+    overflow: auto;
+  }
+  h3 {
+    letter-spacing: 2px;
+    color: #71e5d1;
+  }
+  select,
+  button,
+  input {
+    padding: 7px;
+    border-radius: 5px;
+    border: 0;
+  }
+  select {
+    width: 100%;
+    margin: 5px 0 16px;
+  }
+  div,
+  section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+  }
+  span,
+  #time {
+    flex: 1;
+  }
+  section {
+    padding: 15px;
+  }
+</style>
+<main>
+  <canvas></canvas>
+  <section>
+    <button id="play">Play</button><input id="time" type="range" min="0" step=".001" /><output></output>
+  </section>
+</main>
+<aside>
+  <h3>VFXI2VCRAFT / STUDIO</h3>
+  Effect<select id="effect"></select
+  >Camera<select id="camera"></select
+  >Reaction<select id="reaction">
+    <option>barrier_break</option>
+    <option>guard</option>
+    <option>hit</option>
+    <option>evade</option>
+  </select>
+  <div>
+    Victims<input id="victims" type="number" min="0" max="128" value="3" /><label
+      ><input type="checkbox" id="hitbox" />Bounds</label
+    >
+  </div>
+  <label>Detail<select id="lod"><option value="0">LOD 0</option><option value="1">LOD 1</option><option value="2">LOD 2</option><option value="3">LOD 3</option></select></label>
+  <small id="stats"></small>
+  <div><span>Layers</span>Solo &nbsp; Mute</div>
+  <article></article>
+</aside>
+<script type="importmap">
+  { "imports": { "three": "/node_modules/three/build/three.module.js" } }
+</script>
+<script type="module" src="/studio/main.mjs"></script>

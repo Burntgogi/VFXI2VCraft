@@ -1,0 +1,10 @@
+node_modules/
+out/
+imports/
+.vfx-workspace/
+*.mp4
+*.webm
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

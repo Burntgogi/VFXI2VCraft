@@ -1,0 +1,40 @@
+{
+  "id": "elara_fireball",
+  "name": "Elara Fireball",
+  "seed": 1729,
+  "duration": 2.6,
+  "impactSec": 0.62,
+  "hitboxRadius": 1.93,
+  "targetRange": {
+    "min": 0,
+    "max": 128
+  },
+  "cameras": [
+    "iso",
+    "topdown",
+    "orbit",
+    "shoulder"
+  ],
+  "beats": [
+    0.16,
+    0.32,
+    0.46,
+    0.62,
+    0.84,
+    1.08,
+    1.32,
+    1.72
+  ],
+  "visual": {
+    "primary": "volcanic obsidian fireball with molten magma fissures and multi-lobe pyroclastic blast",
+    "secondary": "golden spiral charge filaments, twin flame ribbons, crimson-gold shockwave, rising charcoal smoke, cooling lava scorch crater",
+    "contrast": "80ms ignition hold, obsidian charring peak, and +460ms inward cloud contraction recoil with simultaneous radial golden spark shower",
+    "avoid": [
+      "purple void plasma",
+      "blue/teal water mist",
+      "cube-like blocky debris",
+      "flat clich\u00e9 ground charge disc",
+      "whiteout over combatants"
+    ]
+  }
+}

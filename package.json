@@ -1,0 +1,64 @@
+{
+  "name": "vfxi2vcraft",
+  "version": "1.0.0",
+  "description": "Host-neutral Three.js WebGL 2 skill VFX runtime and real-GPU verification workflow.",
+  "type": "module",
+  "license": "SEE LICENSE IN licenses/Permissive-1.2.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Burntgogi/VFXI2VCraft.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "core/",
+    "three/",
+    "studio/",
+    "effects/*/effect.mjs",
+    "effects/*/particles.mjs",
+    "effects/*/shaders.mjs",
+    "effects/*/brief.json",
+    "run.mjs",
+    "SKILL.md",
+    "review.md",
+    "README.md",
+    "README.ko.md",
+    "LICENSE",
+    "NOTICE.md",
+    "ATTRIBUTIONS.md",
+    "licenses/Permissive-1.2.md",
+    "licenses/Permissive-1.2.ko.md",
+    "notices/"
+  ],
+  "bin": {
+    "vfxi2vcraft": "./run.mjs"
+  },
+  "exports": {
+    ".": "./core/ctx.mjs",
+    "./core": "./core/ctx.mjs",
+    "./contract": "./core/contract.mjs",
+    "./lint": "./core/lint.mjs",
+    "./report": "./core/report.mjs",
+    "./three": "./three/stage.mjs",
+    "./cast": "./three/cast.mjs",
+    "./three/cast.mjs": "./three/cast.mjs",
+    "./primitives": "./three/primitives.mjs",
+    "./capture": "./three/capture.mjs",
+    "./effects/elara_fireball": "./effects/elara_fireball/effect.mjs",
+    "./effects/astra_meteor": "./effects/astra_meteor/effect.mjs",
+    "./effects/abyssal_tide": "./effects/abyssal_tide/effect.mjs",
+    "./effects/*/effect.mjs": "./effects/*/effect.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "studio": "node ./run.mjs studio",
+    "verify": "node ./run.mjs verify"
+  },
+  "peerDependencies": {
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "three": "^0.182.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "abyssal_tide",
+  "name": "Abyssal Tide",
+  "seed": 2049,
+  "duration": 2.7,
+  "impactSec": 1.1,
+  "hitboxRadius": 2.15,
+  "targetRange": {
+    "min": 0,
+    "max": 128
+  },
+  "cameras": [
+    "iso",
+    "topdown",
+    "orbit",
+    "shoulder"
+  ],
+  "beats": [
+    0.18,
+    0.52,
+    0.88,
+    1.1,
+    1.28,
+    1.48,
+    1.84,
+    2.35
+  ],
+  "visual": {
+    "primary": "sculpted 3D curling deep-sea teal tidal breaker wave",
+    "secondary": "white crest seafoam, turquoise Voronoi floor caustics, swirling tidal currents",
+    "contrast": "translucent golden-aqua defensive ward that splits the crashing wave left and right",
+    "avoid": [
+      "purple plasma trails",
+      "meteor fire or magma cracks",
+      "loose confetti cloud without wave mass"
+    ]
+  },
+  "blockoutMute": [
+    "spray_droplets",
+    "crest_foam"
+  ],
+  "paletteLimits": {
+    "purpleBleedFrac": 0,
+    "orangeBleedFrac": 0
+  }
+}
